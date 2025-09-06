@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Oswald", sans-serif;
+}
+
+body {
+
+    display: flex;
+    justify-content: center;
+    margin: 30px;
+    align-items: center;
+    min-height: 100vh;
+    background: url('./img/CarClub2\ \(2\).png');
+    background-size: cover;
+    background-position: center;
+    color: #520808;
+    font-size: 50px;
+    
+
+}
+
+.titulo-pagina-inicial{
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    align-items: center;
+    min-height: 10vh;
+    background-size: cover;
+    background-position: center;
+    color: #fffdfd;
+    font-size: 50px;
+    backdrop-filter: blur(60px);
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, .2);
+
+}
+
+.pagina-inicial{
+    display: flex;
+    width: 350px;
+    justify-content: center;
+    margin: 20px 35%;
+    align-items: center;
+    min-height: 10vh;
+    background-size: cover;
+    background-position: center;
+    color: #a19f9f;
+    font-size: 16px;
+    background-color: rgba(87, 87, 85, 0.5);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, .2);
+
+}
+
+
+
+.texts{
+
+    display: flex;
+    width: 1200px;
+    justify-content: center;
+    margin: 20px;
+    align-items: center;
+    min-height: 10vh;
+    background-size: cover;
+    background-position: center;
+    color: #e7e5e5;
+    font-size: 50px;
+    position: center;
+}
+
+
+.texto1{
+
+    display: flex;
+    width: 550px;
+    justify-content: center;
+    margin: 20px 25%;
+    align-items: center;
+    min-height: 10vh;
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    font-size: 25px;
+    background-color: rgba(116, 116, 110, 0.833);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, .2);
+    position: center;
+
+}
+
+.imagem {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.imagem img {
+  width: 1000px;
+  border-radius: 10px; /* opcional: cantos arredondados */
+}
